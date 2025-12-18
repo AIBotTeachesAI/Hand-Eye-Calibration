@@ -263,17 +263,6 @@ hand_eye_calibration_output/
 
 ---
 
-## Files
-
-| File | Description |
-|------|-------------|
-| `hand_eye_calibration.ipynb` | Main Colab notebook |
-| `hand_eye_calibration_DETAILED_NOTES.md` | Comprehensive technical documentation |
-| `hand_eye_calibration_readme.md` | This file |
-| `aruco_marker.MOV` | Input video |
-
----
-
 ## References
 
 - **Hand-Eye Calibration**: Tsai & Lenz (1989), "A New Technique for Fully Autonomous and Efficient 3D Robotics Hand/Eye Calibration"
@@ -281,13 +270,3 @@ hand_eye_calibration_output/
 - **OpenCV**: https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html
 - **PyBullet**: Coumans & Bai, "PyBullet Physics Simulation"
 
----
-
-## Part of Robotics Project Roadmap
-
-| Project | Status | Description |
-|---------|--------|-------------|
-| A: Room Navigation | Complete | Visual SLAM → PyBullet Navigation |
-| **B: Hand-Eye Calibration** | **Complete** | **Camera-Robot Alignment** |
-| C: Multi-Sensor Fusion | Next | Camera + IMU + Odometry |
-| D: Mobile Manipulator | Planned | Navigation + Manipulation |
