@@ -209,59 +209,6 @@ Result: Successful pick
 
 ---
 
-## Project Structure
-
-```
-hand_eye_calibration_output/
-├── phase1_sample_frames.png
-├── phase2_aruco_detection.png
-├── phase3_camera_poses.png
-├── phase3_pose_axes.png
-├── phase4_robot_poses.png
-├── phase4_robot_renders.png
-├── phase5_calibration_result.png
-├── phase6_validation.png
-├── phase6_robot_reaching.png
-└── calibration_result.pkl
-```
-
----
-
-## Skills Demonstrated
-
-| Skill | Description |
-|-------|-------------|
-| **Computer Vision** | Fiducial marker detection, pose estimation |
-| **Robotics** | Forward kinematics, coordinate frames |
-| **Calibration** | Hand-eye calibration theory and implementation |
-| **Simulation** | PyBullet physics engine |
-| **Linear Algebra** | Transformation matrices, rotations |
-
----
-
-## Comparison: Simulation vs Real
-
-| Aspect | This Project (Simulation) | Real Application |
-|--------|---------------------------|------------------|
-| Camera poses | From real video | From real camera |
-| Robot poses | Randomly generated | From real robot |
-| Correspondence | Artificial pairing | Physical attachment |
-| Expected error | ~50 cm | < 1 cm |
-| Purpose | Learning the concepts | Production use |
-
----
-
-## Future Improvements
-
-| Enhancement | Description |
-|-------------|-------------|
-| **Real robot** | Use physical robot arm with camera |
-| **Eye-in-hand** | Mount camera on robot end effector |
-| **Camera calibration** | Proper intrinsic calibration with checkerboard |
-| **Visual servoing** | Real-time control using calibration |
-| **ROS integration** | Standard robotics middleware |
-
----
 
 ## References
 
